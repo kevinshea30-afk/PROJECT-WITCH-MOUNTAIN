@@ -1,0 +1,18 @@
+[project]
+name = "witch-mountain"
+version = "1.0.0"
+description = "Write and play 1980s-style choose-your-own-adventure gamebooks"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.ruff]
+line-length = 160
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# Syntax errors, undefined names, unused imports/variables and pycodestyle errors/warnings.
+select = ["E", "F", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
