@@ -1,0 +1,19 @@
+Package: witch-mountain
+Version: @VERSION@
+Architecture: all
+Maintainer: Witch Mountain <witchmountain@localhost>
+Installed-Size: @SIZE@
+Depends: python3 (>= 3.10), python3-pyqt5, python3-pyqt5.qtmultimedia, libqt5multimedia5-plugins, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, fonts-dejavu-core
+Recommends: gstreamer1.0-libav, shared-mime-info, desktop-file-utils, xdg-user-dirs
+Section: games
+Priority: optional
+Description: write and play 1980s-style gamebook adventures
+ Witch Mountain is a builder and player for choose-your-own-adventure
+ gamebooks in the style of the 1980s classics: parchment pages, big
+ section numbers, "turn to 213" choices, an Adventure Sheet with three
+ stats, three meters and an equipment grid, and 2d6 dice tests.
+ .
+ Write sections with pictures and 2 to 4 choices; add requirements,
+ items, meter effects, threshold rules, sounds, pop-ups and four kinds of
+ ending; then play-test straight away. Adventures are single .wmadv
+ files. A sample adventure, Beneath Witch Mountain, is included.

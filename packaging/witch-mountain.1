@@ -1,0 +1,61 @@
+.TH WITCH-MOUNTAIN 1 "December 2026" "Witch Mountain 1.0.0" "Games"
+.SH NAME
+witch-mountain \- write and play 1980s-style gamebook adventures
+.SH SYNOPSIS
+.B witch-mountain
+[\fIFILE\fR] [\fB\-\-play\fR|\fB\-\-edit\fR] [\fB\-\-low\-spec\fR] [\fB\-\-software\fR] [\fB\-\-verbose\fR]
+.br
+.B witch-mountain \-\-self\-test
+.br
+.B witch-mountain \-\-validate \fIFILE\fR
+.SH DESCRIPTION
+Witch Mountain opens on a library of adventure covers. From there you can play an adventure,
+continue a saved game, or open the builder to write or change one.
+.PP
+\fIFILE\fR may be an adventure (\fB.wmadv\fR, a folder with \fBadventure.json\fR, or that file),
+which opens on its title page (or straight into play or the builder with \fB\-\-play\fR or \fB\-\-edit\fR), or a saved game (\fB.wmsave\fR), which continues it.
+.SH OPTIONS
+.TP
+.B \-\-play
+Start playing FILE straight away.
+.TP
+.B \-\-edit
+Open FILE in the builder.
+.TP
+.B \-\-low\-spec
+For this run only: no animations, sounds or cross-fades, plain paper, fast picture scaling, software rendering.
+.TP
+.B \-\-software
+For this run only: software rendering (for broken or very old graphics drivers).
+.TP
+.B \-\-self\-test
+Check the installation (Python, Qt, sound, fonts, the sample adventure) and exit.
+.TP
+.B \-\-validate \fIFILE\fR
+Check an adventure for broken links, orphan pages, missing pictures and rule problems, print them and exit
+(exit status 1 if there are errors).
+.TP
+.B \-\-verbose
+Log extra detail.
+.TP
+.B \-\-version
+Print the version and exit.
+.SH ENVIRONMENT
+.TP
+.B WITCH_MOUNTAIN_LOW_SPEC=1
+Same as \-\-low\-spec.
+.SH FILES
+.TP
+.I ~/Documents/Witch Mountain/Adventures
+The library (can be changed in Settings).
+.TP
+.I ~/.local/share/witch-mountain/saves
+Saved games and autosaves.
+.TP
+.I ~/.config/witch-mountain/witch-mountain.conf
+Settings.
+.TP
+.I ~/.cache/witch-mountain/witch-mountain.log
+Log file.
+.SH SEE ALSO
+/usr/share/doc/witch-mountain/README.md

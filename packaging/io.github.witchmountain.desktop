@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=Witch Mountain
+GenericName=Gamebook Maker
+Comment=Write and play choose-your-own-adventure gamebooks in the 1980s style
+Exec=witch-mountain %f
+Icon=io.github.witchmountain
+Terminal=false
+Categories=Game;AdventureGame;RolePlaying;
+Keywords=gamebook;adventure;choose;story;interactive;fiction;fighting;fantasy;dice;editor;
+MimeType=application/x-witch-mountain-adventure;application/x-witch-mountain-save;
+StartupNotify=true
+StartupWMClass=witch-mountain
+Actions=LowSpec;
+
+[Desktop Action LowSpec]
+Name=Witch Mountain (low-spec mode)
+Exec=witch-mountain --low-spec

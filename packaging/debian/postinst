@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+if [ "$1" = "configure" ]; then
+    # Pre-compile the Python files so normal users never need to write them.
+    python3 -m compileall -q /usr/lib/python3/dist-packages/witchmountain >/dev/null 2>&1 || true
+    # Register the .wmadv / .wmsave file types and the app-menu entry (normally done by dpkg triggers too).
+    if command -v update-mime-database >/dev/null 2>&1; then update-mime-database /usr/share/mime >/dev/null 2>&1 || true; fi
+    if command -v update-desktop-database >/dev/null 2>&1; then update-desktop-database -q /usr/share/applications || true; fi
+    if command -v gtk-update-icon-cache >/dev/null 2>&1; then gtk-update-icon-cache -q -t /usr/share/icons/hicolor || true; fi
+    echo "Witch Mountain installed. Open it from the app menu (search for Witch Mountain), or run: witch-mountain"
+fi
+exit 0

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.witchmountain</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Witch Mountain</name>
+  <summary>Write and play choose-your-own-adventure gamebooks</summary>
+  <description>
+    <p>Witch Mountain is a builder and player for gamebook adventures in the style of the 1980s classics:
+    parchment pages, big section numbers, "turn to 213" choices, an Adventure Sheet with stats, meters and
+    equipment, and dice tests.</p>
+    <p>Write sections with pictures and 2 to 4 choices, add requirements, items, meter effects, threshold
+    rules, sounds, pop-ups and four kinds of ending, then play-test straight away. A sample adventure,
+    Beneath Witch Mountain, is included.</p>
+  </description>
+  <launchable type="desktop-id">io.github.witchmountain.desktop</launchable>
+  <provides><binary>witch-mountain</binary><mediatype>application/x-witch-mountain-adventure</mediatype></provides>
+  <categories><category>Game</category><category>AdventureGame</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0.0" date="2026-12-15"/></releases>
+</component>

@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+case "$1" in
+    remove|upgrade|deconfigure)
+        # Remove compiled Python files (they aren't tracked by dpkg).
+        find /usr/lib/python3/dist-packages/witchmountain -name __pycache__ -type d -prune -exec rm -rf {} + 2>/dev/null || true
+        ;;
+esac
+exit 0

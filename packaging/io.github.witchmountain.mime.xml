@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-witch-mountain-adventure">
+    <comment>Witch Mountain adventure</comment>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="io.github.witchmountain"/>
+    <glob pattern="*.wmadv" weight="80"/>
+  </mime-type>
+  <mime-type type="application/x-witch-mountain-save">
+    <comment>Witch Mountain saved game</comment>
+    <sub-class-of type="application/json"/>
+    <generic-icon name="io.github.witchmountain"/>
+    <glob pattern="*.wmsave" weight="80"/>
+  </mime-type>
+</mime-info>

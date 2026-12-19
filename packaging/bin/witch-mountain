@@ -1,0 +1,7 @@
+#!/usr/bin/python3
+"""Witch Mountain - write and play 1980s-style gamebook adventures."""
+import sys
+
+from witchmountain.main import main
+
+sys.exit(main())
