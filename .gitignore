@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv*/
+*.egg-info/
+build/
+dist/
+
+# Build products (rebuilt by tools/)
+release/
+work/
+chroots/
+screenshots-review/
+*.deb
+*.zip
+.DS_Store
